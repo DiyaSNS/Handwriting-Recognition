@@ -1,4 +1,4 @@
-# End-to-End Handwritten Text Recognition
+# Handwritten Text Recognition
 
 Vision-based sequence recognition on the IAM Handwriting Database.
 Phase 1 baseline: CRNN (CNN + BiLSTM) + CTC.
