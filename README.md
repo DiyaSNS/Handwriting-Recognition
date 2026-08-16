@@ -93,17 +93,6 @@ python compare_models.py \
     --vit_checkpoint checkpoints/best_vit.pt --vit_config configs/config_vit.yaml
 ```
 
-## Roadmap (matches the 4-week plan)
-
-- [x] **Week 1** — IAM loading, preprocessing pipeline, CRNN+CTC baseline, CER/WER
-- [x] **Week 2** — CTC beam search decoding (`utils/beam_search.py`, from-scratch
-      prefix beam search), augmentations (`utils/augmentations.py`),
-      writer-independent split (built into `data/dataset.py`), error analysis
-      / confusion counts (`evaluate.py`'s `error_analysis()`)
-- [x] **Week 3** — ViT encoder + Transformer decoder (`models/vit_ocr.py`,
-      `train_vit.py`), compared against the CRNN baseline via `compare_models.py`
-- [ ] **Week 4** — wrap `demo/infer.py` in a small web UI (Flask/Gradio),
-      Dockerize, write up final results
 
 ### Notes on the Phase 2 (ViT) implementation
 
